@@ -158,6 +158,10 @@
               "path": "generated/air-conditioner/DeLonghi/Pinguino_PAC_EL92_SILENT.json"
             },
             {
+              "name": "Pinguino PAC EX398VUVC",
+              "path": "generated/air-conditioner/DeLonghi/Pinguino_PAC_EX398VUVC.json"
+            },
+            {
               "name": "portable Pinguino-Air-to-Air-PAC-N81 ac",
               "path": "generated/air-conditioner/DeLonghi/Delonghi_portable_Pinguino-Air-to-Air-PAC-N81_ac.json"
             }
@@ -338,6 +342,10 @@
               "path": "generated/air-conditioner/Hisense/Hisense_DG11J1-99_fahrenheit.json"
             },
             {
+              "name": "DG11R1-01",
+              "path": "generated/air-conditioner/Hisense/Hisense_DG11R1-01.json"
+            },
+            {
               "name": "room AC",
               "path": "generated/air-conditioner/Hisense/Hisense_room_AC.json"
             },
@@ -362,6 +370,15 @@
             {
               "name": "MN10CESS",
               "path": "generated/air-conditioner/Honeywell/Honeywell_MN10CESS.json"
+            }
+          ]
+        },
+        {
+          "name": "Igenix",
+          "models": [
+            {
+              "name": "IG9901",
+              "path": "generated/air-conditioner/Igenix/Igenix_IG9901.json"
             }
           ]
         },
@@ -471,6 +488,15 @@
           ]
         },
         {
+          "name": "Lloyd",
+          "models": [
+            {
+              "name": "GLS12I3FWSBV",
+              "path": "generated/air-conditioner/Lloyd/Lloyd_GLS12I3FWSBV.json"
+            }
+          ]
+        },
+        {
           "name": "Logik",
           "models": [
             {
@@ -540,6 +566,19 @@
             {
               "name": "Air Cooler",
               "path": "generated/air-conditioner/Moretti/Moretti_Air_Cooler.json"
+            }
+          ]
+        },
+        {
+          "name": "Ocean Breeze",
+          "models": [
+            {
+              "name": "Ocean Breeze OBZ-06CR",
+              "path": "generated/air-conditioner/Ocean_Breeze/Ocean_Breeze_OBZ-06CR.json"
+            },
+            {
+              "name": "Ocean Breeze OBZ-08CR",
+              "path": "generated/air-conditioner/Ocean_Breeze/Ocean_Breeze_OBZ-08CR.json"
             }
           ]
         },
@@ -663,6 +702,24 @@
             {
               "name": "Tcl",
               "path": "generated/air-conditioner/TCL/Tcl.json"
+            }
+          ]
+        },
+        {
+          "name": "Thorben",
+          "models": [
+            {
+              "name": "Thor 4 in 1 WiFi",
+              "path": "generated/air-conditioner/Thorben/Thor_4_in_1_WiFi.json"
+            }
+          ]
+        },
+        {
+          "name": "Tornado",
+          "models": [
+            {
+              "name": "AC Gree",
+              "path": "generated/air-conditioner/Tornado/Tornado_AC_Gree.json"
             }
           ]
         },
@@ -1015,6 +1072,15 @@
           ]
         },
         {
+          "name": "Disney",
+          "models": [
+            {
+              "name": "C1310ATV",
+              "path": "generated/television/Disney/DISNEY_C1310ATV.json"
+            }
+          ]
+        },
+        {
           "name": "Dual",
           "models": [
             {
@@ -1107,6 +1173,10 @@
             {
               "name": "remote NH303UD",
               "path": "generated/television/Emerson/Emerson_remote_NH303UD.json"
+            },
+            {
+              "name": "TC0910R",
+              "path": "generated/television/Emerson/Emerson_TC0910R.json"
             }
           ]
         },
@@ -1165,6 +1235,15 @@
             {
               "name": "FINLUX",
               "path": "generated/television/FINLUX/FINLUX.json"
+            }
+          ]
+        },
+        {
+          "name": "FPD",
+          "models": [
+            {
+              "name": "CG40-P3",
+              "path": "generated/television/FPD/FPD_CG40-P3.json"
             }
           ]
         },
@@ -1526,6 +1605,10 @@
               "path": "generated/television/LG/LG_AKB75855501.json"
             },
             {
+              "name": "AKB76040302",
+              "path": "generated/television/LG/LG_AKB76040302.json"
+            },
+            {
               "name": "AKB76043102",
               "path": "generated/television/LG/LG_AKB76043102.json"
             },
@@ -1637,6 +1720,15 @@
             {
               "name": "LCD TV",
               "path": "generated/television/Mivar/Mivar_LCD_TV.json"
+            }
+          ]
+        },
+        {
+          "name": "MontgomeryWard",
+          "models": [
+            {
+              "name": "Montgomery Ward JSA12232",
+              "path": "generated/television/MontgomeryWard/Montgomery_Ward_JSA12232.json"
             }
           ]
         },
@@ -1823,6 +1915,15 @@
             {
               "name": "XXPFL9955H",
               "path": "generated/television/Philips/Philips_XXPFL9955H.json"
+            }
+          ]
+        },
+        {
+          "name": "Planar",
+          "models": [
+            {
+              "name": "EP5814K raw",
+              "path": "generated/television/Planar/Planar_EP5814K_raw.json"
             }
           ]
         },
@@ -2241,6 +2342,10 @@
               "path": "generated/television/Sony/Sony_Bravia.json"
             },
             {
+              "name": "Bravia K-65XR70M2",
+              "path": "generated/television/Sony/Sony_Bravia_K-65XR70M2.json"
+            },
+            {
               "name": "Bravia KD-55XF80xx-49XF80xx-43XF80xx",
               "path": "generated/television/Sony/Sony_Bravia_KD-55XF80xx-49XF80xx-43XF80xx.json"
             },
@@ -2331,6 +2436,15 @@
             {
               "name": "XBR RM-TD017",
               "path": "generated/television/Sony/Sony_XBR_RM-TD017.json"
+            }
+          ]
+        },
+        {
+          "name": "Starwind",
+          "models": [
+            {
+              "name": "TV",
+              "path": "generated/television/Starwind/Starwind_TV.json"
             }
           ]
         },
@@ -2511,6 +2625,10 @@
             {
               "name": "50C350LC",
               "path": "generated/television/Toshiba/Toshiba_50C350LC.json"
+            },
+            {
+              "name": "CT 847",
+              "path": "generated/television/Toshiba/Toshiba_CT_847.json"
             },
             {
               "name": "CT-32F2",

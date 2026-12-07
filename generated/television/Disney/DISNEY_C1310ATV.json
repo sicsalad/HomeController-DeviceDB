@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "deviceType": "Television",
+  "manufacturer": "Disney",
+  "model": "C1310ATV",
+  "verification": "community-capture",
+  "controlMethods": [
+    {
+      "transport": "infrared",
+      "protocol": "NEC42",
+      "kind": "commands",
+      "frequencyHz": 0,
+      "commands": [
+        {
+          "name": "Power",
+          "canonical": "Power",
+          "type": "parsed",
+          "address": "00 01 00 00",
+          "command": "12 00 00 00"
+        },
+        {
+          "name": "Input",
+          "canonical": "Source",
+          "type": "parsed",
+          "address": "00 01 00 00",
+          "command": "0A 00 00 00"
+        },
+        {
+          "name": "Ch_next",
+          "canonical": "ChannelUp",
+          "type": "parsed",
+          "address": "00 01 00 00",
+          "command": "10 00 00 00"
+        },
+        {
+          "name": "Ch_prev",
+          "canonical": "ChannelDown",
+          "type": "parsed",
+          "address": "00 01 00 00",
+          "command": "14 00 00 00"
+        },
+        {
+          "name": "Vol_up",
+          "canonical": "VolumeUp",
+          "type": "parsed",
+          "address": "00 01 00 00",
+          "command": "13 00 00 00"
+        },
+        {
+          "name": "Vol_dn",
+          "canonical": "VolumeDown",
+          "type": "parsed",
+          "address": "00 01 00 00",
+          "command": "17 00 00 00"
+        },
+        {
+          "name": "Mute",
+          "canonical": "Mute",
+          "type": "parsed",
+          "address": "00 01 00 00",
+          "command": "48 00 00 00"
+        },
+        {
+          "name": "Menu",
+          "canonical": "Menu",
+          "type": "parsed",
+          "address": "00 01 00 00",
+          "command": "1E 00 00 00"
+        },
+        {
+          "name": "1",
+          "canonical": "Digit1",
+          "type": "parsed",
+          "address": "00 01 00 00",
+          "command": "16 00 00 00"
+        },
+        {
+          "name": "2",
+          "canonical": "Digit2",
+          "type": "parsed",
+          "address": "00 01 00 00",
+          "command": "1A 00 00 00"
+        },
+        {
+          "name": "3",
+          "canonical": "Digit3",
+          "type": "parsed",
+          "address": "00 01 00 00",
+          "command": "0F 00 00 00"
+        },
+        {
+          "name": "4",
+          "canonical": "Digit4",
+          "type": "parsed",
+          "address": "00 01 00 00",
+          "command": "1F 00 00 00"
+        },
+        {
+          "name": "5",
+          "canonical": "Digit5",
+          "type": "parsed",
+          "address": "00 01 00 00",
+          "command": "01 00 00 00"
+        },
+        {
+          "name": "6",
+          "canonical": "Digit6",
+          "type": "parsed",
+          "address": "00 01 00 00",
+          "command": "02 00 00 00"
+        },
+        {
+          "name": "7",
+          "canonical": "Digit7",
+          "type": "parsed",
+          "address": "00 01 00 00",
+          "command": "19 00 00 00"
+        },
+        {
+          "name": "8",
+          "canonical": "Digit8",
+          "type": "parsed",
+          "address": "00 01 00 00",
+          "command": "04 00 00 00"
+        },
+        {
+          "name": "9",
+          "canonical": "Digit9",
+          "type": "parsed",
+          "address": "00 01 00 00",
+          "command": "05 00 00 00"
+        },
+        {
+          "name": "0",
+          "canonical": "Digit0",
+          "type": "parsed",
+          "address": "00 01 00 00",
+          "command": "1B 00 00 00"
+        },
+        {
+          "name": "_.",
+          "canonical": "Custom1",
+          "type": "parsed",
+          "address": "00 01 00 00",
+          "command": "07 00 00 00"
+        },
+        {
+          "name": "Ok",
+          "canonical": "Ok",
+          "type": "parsed",
+          "address": "00 01 00 00",
+          "command": "08 00 00 00"
+        },
+        {
+          "name": "Lang",
+          "canonical": "Custom2",
+          "type": "parsed",
+          "address": "00 01 00 00",
+          "command": "57 00 00 00"
+        },
+        {
+          "name": "Sub_ch",
+          "canonical": "Custom3",
+          "type": "parsed",
+          "address": "00 01 00 00",
+          "command": "1C 00 00 00"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "type": "Flipper-IRDB",
+      "path": "TVs/Disney/DISNEY_C1310ATV.ir",
+      "license": "CC0-1.0"
+    }
+  ]
+}

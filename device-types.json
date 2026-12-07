@@ -758,6 +758,31 @@
       ]
     },
     {
+      "id": "kvms",
+      "displayName": "Kvms",
+      "displayNames": {
+        "en": "Kvms",
+        "hu": "Kvms",
+        "de": "Kvms",
+        "fr": "Kvms",
+        "ru": "Kvms"
+      },
+      "icon": "🎛️",
+      "connections": [
+        "infrared"
+      ],
+      "databaseTypeNames": [
+        "KVMs"
+      ],
+      "sourcePathHints": [
+        "KVMs"
+      ],
+      "defaultUiTemplates": {},
+      "testCommands": [
+        "Power"
+      ]
+    },
+    {
       "id": "laserdisc",
       "displayName": "LaserDisc Player",
       "displayNames": {
@@ -1061,6 +1086,31 @@
       ],
       "sourcePathHints": [
         "Streaming_Devices"
+      ],
+      "defaultUiTemplates": {},
+      "testCommands": [
+        "Power"
+      ]
+    },
+    {
+      "id": "supersonic",
+      "displayName": "Supersonic",
+      "displayNames": {
+        "en": "Supersonic",
+        "hu": "Supersonic",
+        "de": "Supersonic",
+        "fr": "Supersonic",
+        "ru": "Supersonic"
+      },
+      "icon": "🎛️",
+      "connections": [
+        "infrared"
+      ],
+      "databaseTypeNames": [
+        "SuperSonic"
+      ],
+      "sourcePathHints": [
+        "SuperSonic"
       ],
       "defaultUiTemplates": {},
       "testCommands": [

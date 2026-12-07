@@ -26,6 +26,20 @@
           "command": "15 00 00 00"
         },
         {
+          "name": "PowerOn",
+          "canonical": "Custom2",
+          "type": "parsed",
+          "address": "01 00 00 00",
+          "command": "2E 00 00 00"
+        },
+        {
+          "name": "PowerOff",
+          "canonical": "Custom3",
+          "type": "parsed",
+          "address": "01 00 00 00",
+          "command": "2F 00 00 00"
+        },
+        {
           "name": "1",
           "canonical": "Digit1",
           "type": "parsed",
@@ -189,45 +203,38 @@
         },
         {
           "name": "Hdmi_1",
-          "canonical": "Custom2",
+          "canonical": "Custom4",
           "type": "parsed",
           "address": "1A 00 00 00",
           "command": "5A 00 00 00"
         },
         {
           "name": "Hdmi_2",
-          "canonical": "Custom3",
+          "canonical": "Custom5",
           "type": "parsed",
           "address": "1A 00 00 00",
           "command": "5B 00 00 00"
         },
         {
           "name": "Hdmi_3",
-          "canonical": "Custom4",
+          "canonical": "Custom6",
           "type": "parsed",
           "address": "1A 00 00 00",
           "command": "5C 00 00 00"
         },
         {
           "name": "Hdmi_4",
-          "canonical": "Custom5",
+          "canonical": "Custom7",
           "type": "parsed",
           "address": "1A 00 00 00",
           "command": "5D 00 00 00"
         },
         {
           "name": "Dot",
-          "canonical": "Custom6",
+          "canonical": "Custom8",
           "type": "parsed",
           "address": "97 00 00 00",
           "command": "1D 00 00 00"
-        },
-        {
-          "name": "Cc",
-          "canonical": "Custom7",
-          "type": "parsed",
-          "address": "97 00 00 00",
-          "command": "28 00 00 00"
         },
         {
           "name": "Red",
@@ -256,13 +263,6 @@
           "type": "parsed",
           "address": "97 00 00 00",
           "command": "24 00 00 00"
-        },
-        {
-          "name": "Help",
-          "canonical": "Custom8",
-          "type": "parsed",
-          "address": "C4 00 00 00",
-          "command": "4D 00 00 00"
         },
         {
           "name": "Back",

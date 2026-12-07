@@ -972,13 +972,18 @@
           "confidence": "community-signature-group"
         },
         {
-          "name": "KD-55X80CK",
-          "codeSetId": "auto-tv-sony-6db5613033",
+          "name": "Bravia K-65XR70M2",
+          "codeSetId": "auto-tv-sony-bae365fb92",
           "confidence": "community-signature-group"
         },
         {
-          "name": "RM-GD014",
-          "codeSetId": "auto-tv-sony-644af7c2b1",
+          "name": "FW 75BZ40H",
+          "codeSetId": "auto-tv-sony-bae365fb92",
+          "confidence": "community-signature-group"
+        },
+        {
+          "name": "KD-55X80CK",
+          "codeSetId": "auto-tv-sony-6db5613033",
           "confidence": "community-signature-group"
         },
         {
@@ -1011,12 +1016,6 @@
           "testCommand": "Power"
         },
         {
-          "id": "auto-tv-sony-644af7c2b1",
-          "name": "Sony TV SIRC 644AF",
-          "path": "codesets/television/Sony/auto-tv-sony-644af7c2b1.json",
-          "testCommand": "Power"
-        },
-        {
           "id": "auto-tv-sony-6db5613033",
           "name": "Sony TV SIRC 6DB56",
           "path": "codesets/television/Sony/auto-tv-sony-6db5613033.json",
@@ -1026,6 +1025,12 @@
           "id": "auto-tv-sony-81fb4a6503",
           "name": "Sony TV SIRC 81FB4",
           "path": "codesets/television/Sony/auto-tv-sony-81fb4a6503.json",
+          "testCommand": "Power"
+        },
+        {
+          "id": "auto-tv-sony-bae365fb92",
+          "name": "Sony TV SIRC BAE36",
+          "path": "codesets/television/Sony/auto-tv-sony-bae365fb92.json",
           "testCommand": "Power"
         },
         {
