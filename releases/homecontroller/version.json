@@ -11,6 +11,6 @@
     "developmentVersionCode":  1798567053,
     "developmentCommit":  "94e34705c030a1daa7a9d67df61ee0d6ffefe894",
     "developmentBranch":  "feature/device-db-v1",
-    "developmentUpdatedUtc":  "2026-12-29T17:57:33Z",
-    "buildStatus":  "building"
+    "developmentUpdatedUtc":  "2026-12-29T17:57:36Z",
+    "buildStatus":  "failed"
 }
