@@ -1,16 +1,16 @@
 {
-    "version":  "1.0.1545",
-    "versionCode":  1792538145,
-    "publishedUtc":  "2026-10-20T23:24:40Z",
-    "commit":  "51e666156608a7d5a0a03ab4478f53612f4fc472",
+    "version":  "1.0.1546",
+    "versionCode":  1798567281,
+    "publishedUtc":  "2026-12-29T18:13:49Z",
+    "commit":  "94e34705c030a1daa7a9d67df61ee0d6ffefe894",
     "branch":  "feature/device-db-v1",
     "apkUrl":  "https://github.com/sicsalad/HomeController-DeviceDB/releases/download/homecontroller-latest/HomeController-latest.apk",
     "releaseNotes":  "Latest signed HomeController Android build from feature/device-db-v1.",
-    "sha256":  "0e0714322b2daa1eaa211c1db3de88a1e7db3a80644887f172d30e0fe443a11c",
+    "sha256":  "c7a02427bb7924a275f291a2df8ace5799190aa0acfe150f76353c81e11799dc",
     "developmentVersion":  "1.0.1546",
     "developmentVersionCode":  1798567281,
     "developmentCommit":  "94e34705c030a1daa7a9d67df61ee0d6ffefe894",
     "developmentBranch":  "feature/device-db-v1",
-    "developmentUpdatedUtc":  "2026-12-29T18:01:21Z",
-    "buildStatus":  "building"
+    "developmentUpdatedUtc":  "2026-12-29T18:13:49Z",
+    "buildStatus":  "success"
 }
