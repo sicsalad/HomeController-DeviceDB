@@ -8,9 +8,9 @@
     "releaseNotes":  "Latest signed HomeController Android build from feature/device-db-v1.",
     "sha256":  "0e0714322b2daa1eaa211c1db3de88a1e7db3a80644887f172d30e0fe443a11c",
     "developmentVersion":  "1.0.1546",
-    "developmentVersionCode":  1798567053,
+    "developmentVersionCode":  1798567281,
     "developmentCommit":  "94e34705c030a1daa7a9d67df61ee0d6ffefe894",
     "developmentBranch":  "feature/device-db-v1",
-    "developmentUpdatedUtc":  "2026-12-29T17:57:36Z",
-    "buildStatus":  "failed"
+    "developmentUpdatedUtc":  "2026-12-29T18:01:21Z",
+    "buildStatus":  "building"
 }
